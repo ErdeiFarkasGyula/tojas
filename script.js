@@ -1,6 +1,6 @@
-const canvas = document.getElementById('canvas');
+const canvas = document.getElementById('rajzCanvas');
 const ctx = canvas.getContext('2d');
-const colourPicker = document.getElementById('colourPicker');
+const colourPicker = document.getElementById('szinValaszto');
 
 let isDrawing = false;
 let lastX = 0;
